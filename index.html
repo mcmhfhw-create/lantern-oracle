@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lantern Oracle - a one-file offline GM & solo RPG toolkit ($7)</title>
+<meta name="description" content="Yes/no oracle, NPC, tavern, settlement, plot hook and encounter generators, dice roller and session log in a single HTML file. Works offline, no account. $7 once.">
+<style>
+body{margin:0;background:#16130f;color:#eadfc8;font:18px/1.6 Georgia,serif}
+.w{max-width:720px;margin:auto;padding:28px 20px}
+h1{color:#e8a33d;font-size:38px;line-height:1.15;margin:.3em 0}h2{color:#e8a33d;font-size:22px;margin-top:1.6em}
+.buy{display:inline-block;background:#e8a33d;color:#16130f;font-weight:bold;padding:14px 26px;border-radius:8px;text-decoration:none;font-size:20px;margin:10px 0}
+.dim{color:#a39680;font-size:15px}
+pre{background:#221d17;border:1px solid #3a3126;border-radius:8px;padding:14px;white-space:pre-wrap;font:15px/1.5 Georgia,serif}
+pre b{color:#e8a33d}li{margin:.3em 0}
+</style><script src="config.js"></script></head><body><div class="w">
+<div class="dim">Lantern Oracle</div>
+<h1>Your whole GM screen in one file that works offline.</h1>
+<p>Lantern Oracle is a single HTML file for game masters and solo role-players. Open it in any browser, on a laptop or phone, with no internet, no account and no ads. Ask the oracle a question, pull an NPC with a secret out of thin air, and keep the whole session in a log you can export.</p>
+<p><a class="buy" href="#" id="buy1">Buy for $7</a><br><span class="dim">One-time price. One file. Yours to keep.</span></p>
+
+<h2>What is in it</h2>
+<ul>
+<li><b>Yes/no oracle</b> with five likelihood levels, "and/but" results and occasional twists.</li>
+<li><b>Nine generators</b>: NPC (looks, manner, want, secret), tavern or place, settlement, plot hook, scene twist, trinket, road encounter, spark words, weather.</li>
+<li><b>Dice roller</b>: any XdY+Z, keep highest or lowest (4d6k3, 2d20kl1).</li>
+<li><b>Session log</b>: every result and your own notes in one timeline, saved in your browser, exportable to Markdown, printable.</li>
+<li><b>System-neutral</b>: low-fantasy flavour, no rules from any game, fits any system.</li>
+</ul>
+
+<h2>What the output looks like</h2>
+<pre><b>NPC</b>
+Hesper Nettlebank, lamplighter
+Looks: an expensive ring that does not fit
+Manner: cheerfully dishonest
+Wants: to prove a dead man innocent
+Secret: knows a hidden way into the keep
+
+<b>Plot hook</b>
+A dying traveller wants a sealed box delivered unopened to the harbourmaster - but someone else took the same job.
+
+<b>Oracle [Unlikely, rolled 21]</b>
+Yes, but... (at a cost)</pre>
+
+<h2>Plain answers</h2>
+<p><b>How big is it?</b> Small. Original tables written for this tool: a few hundred of entries that combine into many thousands of results. It is a small, focused tool, not a 300-page book.</p>
+<p><b>Does it phone home?</b> No. There is no network code in the file. Your log stays in your browser.</p>
+<p><b>What do I get?</b> One file, <code>lantern-oracle.html</code>. Save it anywhere and double-click it.</p>
+<p><a class="buy" href="#" id="buy2">Buy for $7</a></p>
+<p class="dim" id="off" style="display:none">Ordering is not open yet.</p>
+</div>
+<script>
+["buy1","buy2"].forEach(function(id){var a=document.getElementById(id);
+ if(typeof ORDER_FORM_URL=="string"&&ORDER_FORM_URL){a.href=ORDER_FORM_URL}
+ else{a.onclick=function(){document.getElementById("off").style.display="block";return false}}});
+</script></body></html>
