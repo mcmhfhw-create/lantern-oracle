@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><title>Order Lantern Oracle</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:34rem;margin:3rem auto;padding:0 1rem;color:#1c1c1c;background:#fafaf7}
+h1{font-size:1.5rem;margin-bottom:.3rem}input[type=email]{width:100%;box-sizing:border-box;padding:.7rem;font-size:1rem;border:1px solid #999;border-radius:6px;margin:.4rem 0 1rem}
+button,.btn{display:inline-block;background:#1f4e79;color:#fff;border:0;border-radius:6px;padding:.75rem 1.3rem;font-size:1rem;text-decoration:none;cursor:pointer}
+.muted{color:#555;font-size:.9rem}.box{background:#fff;border:1px solid #ddd;border-radius:8px;padding:1.2rem 1.4rem}
+@media(prefers-color-scheme:dark){body{background:#17181a;color:#e8e8e8}.box{background:#202225;border-color:#3a3d42}.muted{color:#aaa}input[type=email]{background:#17181a;color:#e8e8e8;border-color:#666}}</style></head><body>
+<h1>Lantern Oracle &mdash; $7</h1>
+<p>One-time price. Enter your email address to continue.</p>
+<form id="f" class="box">
+<label for="e">Email address</label>
+<input id="e" type="email" required autocomplete="email">
+<button id="b" type="submit">Continue</button>
+</form>
+<p class="muted"><a href="./">Back to the product page</a></p>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var b=document.getElementById('b');b.disabled=true;b.textContent='One moment...';
+  var go=function(){location.href='thanks.html'};
+  var body=new URLSearchParams();body.append('entry.1014671459',document.getElementById('e').value);
+  var t=setTimeout(go,6000);
+  fetch('https://docs.google.com/forms/d/e/1FAIpQLSeVNXdasYYPBR22i2cOe5RGMBxewO5N-UOuKVrx7xDRgHhKxQ/formResponse',{method:'POST',mode:'no-cors',body:body})
+    .then(function(){clearTimeout(t);go()},function(){clearTimeout(t);go()});
+});
+</script></body></html>

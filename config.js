@@ -1,2 +1,2 @@
-// Operator: paste the public link of your order form between the quotes.
-var ORDER_FORM_URL = "";
+// Order page for the buy button.
+var ORDER_FORM_URL = "order.html";
